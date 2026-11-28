@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-28T15:20:39+00:00",
+ "updated_at": "2026-11-28T15:20:43+00:00",
  "finalized": false,
- "next_id": 995,
+ "next_id": 996,
  "submissions": [
   {
    "id": 1,
@@ -22742,6 +22742,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 995,
+   "source": "issue",
+   "number": 1384,
+   "url": "https://github.com/gisup89/competition/issues/1384",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-11-28T15:20:21+00:00",
+   "filename": "r92_hedge_r59_2_r21_1_1128_0024.csv.csv",
+   "sha256": "b60aff14b30bfc77cb0b76dd0e841495bd1a406f86ff8641a80cd47772431c69",
+   "public_score": 2827.0141308516,
+   "private_enc": "gAAAAABrCvFLyDjy0tzwvWgkpGsPxdXa-yTOWnYQ2dl-4UkrIq0k-jDf11gpaMc3iz7jyU9iYvwrpsJbM4rpoqfL8-yBLMfpWQPbOLbosNBzVZ4Kf5oUCCIJBKWfSAcO12FtjixtKTG8",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -22771,8 +22793,8 @@
    "best_submission_id": 865,
    "best_at": "2026-11-25T15:20:06+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1189",
-   "n_submissions": 98,
-   "last_at": "2026-11-28T15:20:14+00:00",
+   "n_submissions": 99,
+   "last_at": "2026-11-28T15:20:21+00:00",
    "rank": 2
   },
   {
