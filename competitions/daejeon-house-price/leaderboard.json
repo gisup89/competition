@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-28T14:58:45+00:00",
+ "updated_at": "2026-11-28T15:15:04+00:00",
  "finalized": false,
- "next_id": 991,
+ "next_id": 992,
  "submissions": [
   {
    "id": 1,
@@ -22654,6 +22654,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 991,
+   "source": "issue",
+   "number": 1379,
+   "url": "https://github.com/gisup89/competition/issues/1379",
+   "github": "seonghyeon-ox",
+   "submitter": "캥거루근육단단",
+   "participant_key": "team:캥거루근육단단",
+   "participant_type": "team",
+   "display": "캥거루근육단단",
+   "members": [
+    "캥거루근육단단"
+   ],
+   "created_at": "2026-11-28T15:14:40+00:00",
+   "filename": "submission_daejeon-house-price_202611281513.csv",
+   "sha256": "12fff85b52e2f409607cc1eaacf879468c2d6581ebd6401c63ef12c6bfed09cd",
+   "public_score": 2843.2359729635,
+   "private_enc": "gAAAAABrCu_4JFlFXgImIBLKboqyiu5mB4rJmv8lCJditmyn21eKEQ53BYkMni52EKayDRuBJquJnHSXwm5igFMMkpc6lg4656NvF8Ad4WVBXJU4w9Cy-PHregMCL0z2_zM_txzJxU38",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -22967,8 +22989,8 @@
    "best_submission_id": 341,
    "best_at": "2026-11-15T08:27:23+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/373",
-   "n_submissions": 25,
-   "last_at": "2026-11-28T06:20:32+00:00",
+   "n_submissions": 26,
+   "last_at": "2026-11-28T15:14:40+00:00",
    "rank": 20
   },
   {
