@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-28T15:43:28+00:00",
+ "updated_at": "2026-11-28T15:44:01+00:00",
  "finalized": false,
- "next_id": 998,
+ "next_id": 999,
  "submissions": [
   {
    "id": 1,
@@ -22808,6 +22808,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 998,
+   "source": "issue",
+   "number": 1386,
+   "url": "https://github.com/gisup89/competition/issues/1386",
+   "github": "hayun-0",
+   "submitter": "TEST_하윤",
+   "participant_key": "team:TEST_하윤",
+   "participant_type": "team",
+   "display": "TEST_하윤",
+   "members": [
+    "TEST_하윤"
+   ],
+   "created_at": "2026-11-28T15:43:40+00:00",
+   "filename": "submission_p39.csv.csv",
+   "sha256": "ccb4bd8499460a89a5a704b6797f017a098d5395fb8210cb8f1788aab170b33e",
+   "public_score": 2756.5955478945,
+   "private_enc": "gAAAAABrCvbBBnIT8MVbW604fMGShagO5P4hpOR3zKw_pnfh4IBRyVggFmW3RaL_JFbNzoREcw8V4eKkVj70kIuJI4nVm3ybinHh_ye_SW011XZyERJLgpl-OA6kbvuT3Wcn1O9Tv5k1",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -22852,8 +22874,8 @@
    "best_submission_id": 778,
    "best_at": "2026-11-23T15:44:23+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1022",
-   "n_submissions": 65,
-   "last_at": "2026-11-28T15:43:06+00:00",
+   "n_submissions": 66,
+   "last_at": "2026-11-28T15:43:40+00:00",
    "rank": 3
   },
   {
