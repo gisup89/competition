@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-11-29T07:06:33+00:00",
+ "updated_at": "2026-11-29T07:07:20+00:00",
  "finalized": false,
- "next_id": 334,
+ "next_id": 335,
  "submissions": [
   {
    "id": 1,
@@ -7663,6 +7663,28 @@
    "note": "R11 (ARDIS/CVL 기본학습부터) 02_best36_plus_r11m5",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 334,
+   "source": "issue",
+   "number": 1411,
+   "url": "https://github.com/gisup89/competition/issues/1411",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-11-29T07:07:01+00:00",
+   "filename": "03_best36_plus_r11all.csv.csv",
+   "sha256": "03ed73a75bee695eb08a4a8c1d8483d9a60a05ef4d6845fb046e659e73dad407",
+   "public_score": 0.9948364888,
+   "private_enc": "gAAAAABrC88op6YftLxBChxp2zAPWdtkDHeemVicO2u2VyJyfirIjcylv_bhngn52NDZJtRfSNmi3hBANsUVnW3ZdXRyOmp8WKvESkFayAIBdJF2LlPmkweP2PtrP56gIKSxAsSBHWCr",
+   "note": "R11 (ARDIS/CVL 기본학습부터) 03_best36_plus_r11all",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -7732,6 +7754,21 @@
    "rank": 4
   },
   {
+   "key": "team:TEST_동섭",
+   "display": "TEST_동섭",
+   "type": "team",
+   "members": [
+    "TEST_동섭"
+   ],
+   "best_public": 0.9948364888,
+   "best_submission_id": 334,
+   "best_at": "2026-11-29T07:07:01+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1411",
+   "n_submissions": 58,
+   "last_at": "2026-11-29T07:07:01+00:00",
+   "rank": 5
+  },
+  {
    "key": "team:TEST_재홍",
    "display": "TEST_재홍",
    "type": "team",
@@ -7744,21 +7781,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/701",
    "n_submissions": 10,
    "last_at": "2026-11-18T14:12:43+00:00",
-   "rank": 5
-  },
-  {
-   "key": "team:TEST_동섭",
-   "display": "TEST_동섭",
-   "type": "team",
-   "members": [
-    "TEST_동섭"
-   ],
-   "best_public": 0.9939759036,
-   "best_submission_id": 314,
-   "best_at": "2026-11-27T12:38:53+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1302",
-   "n_submissions": 57,
-   "last_at": "2026-11-29T07:06:09+00:00",
    "rank": 6
   },
   {
