@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-29T04:12:17+00:00",
+ "updated_at": "2026-11-29T04:42:12+00:00",
  "finalized": false,
- "next_id": 1012,
+ "next_id": 1013,
  "submissions": [
   {
    "id": 1,
@@ -23136,6 +23136,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1012,
+   "source": "issue",
+   "number": 1402,
+   "url": "https://github.com/gisup89/competition/issues/1402",
+   "github": "hyunsuh20231376",
+   "submitter": "경마1",
+   "participant_key": "team:트로이경마",
+   "participant_type": "team",
+   "display": "트로이경마",
+   "members": [
+    "경마1",
+    "경마2",
+    "트로이경마4",
+    "트로이경마3"
+   ],
+   "created_at": "2026-11-29T04:41:52+00:00",
+   "filename": "submission_daejeon-house-price_202611290441.csv",
+   "sha256": "0c6afc025ee541a5a45d1cb0df9802fbb9b20a080a910cc5e1cff113a2e1ca6b",
+   "public_score": 2784.3032732798,
+   "private_enc": "gAAAAABrC60kRr5lbgBsqALMwLF4cUrxoxtyLkMg1-o7O1GOUrfFS1HIPvP4pIGdDHFNRAutG5YT_osnRdofZNql9W9TPOS54uw0I9rQE1s2SLnPZjbNvnWox7OliWAQ9-rjebWn012v",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -23339,8 +23364,8 @@
    "best_submission_id": 766,
    "best_at": "2026-11-23T14:48:06+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1010",
-   "n_submissions": 97,
-   "last_at": "2026-11-28T17:54:43+00:00",
+   "n_submissions": 98,
+   "last_at": "2026-11-29T04:41:52+00:00",
    "rank": 13
   },
   {
