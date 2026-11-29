@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-11-29T07:05:40+00:00",
+ "updated_at": "2026-11-29T07:06:33+00:00",
  "finalized": false,
- "next_id": 333,
+ "next_id": 334,
  "submissions": [
   {
    "id": 1,
@@ -7641,6 +7641,28 @@
    "note": "R11 (ARDIS/CVL 기본학습부터) 01_best36_plus_r11vgg",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 333,
+   "source": "issue",
+   "number": 1410,
+   "url": "https://github.com/gisup89/competition/issues/1410",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-11-29T07:06:09+00:00",
+   "filename": "02_best36_plus_r11m5.csv.csv",
+   "sha256": "2394de055b9bc1f5d78806ead39f05590081389abb534d5804ac6975163d7671",
+   "public_score": 0.9939759036,
+   "private_enc": "gAAAAABrC875i1RuW6a-Pn3CxjvtWEarms9nEmoCv4367Inc4cHS7UKfOQXp_ESFuv88_o60_kqPUZi12b0sxxkHfEvvk2Ht15SPlipxhQcGpLyIVvyv8VzvK0FQ_zkCsP8Yj8ION9m3",
+   "note": "R11 (ARDIS/CVL 기본학습부터) 02_best36_plus_r11m5",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -7735,8 +7757,8 @@
    "best_submission_id": 314,
    "best_at": "2026-11-27T12:38:53+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1302",
-   "n_submissions": 56,
-   "last_at": "2026-11-29T07:05:18+00:00",
+   "n_submissions": 57,
+   "last_at": "2026-11-29T07:06:09+00:00",
    "rank": 6
   },
   {
