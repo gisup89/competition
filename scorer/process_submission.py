@@ -105,6 +105,10 @@ def extract_context(event: dict) -> dict:
         "created_at": issue["created_at"],
         "head_repo": None,
         "head_sha": None,
+        "action": event.get("action") or "",
+        "sender": ((event.get("sender") or {}).get("login") or ""),
+        "repo_owner": (((event.get("repository") or {}).get("owner") or {}).get("login")
+                       or os.environ.get("GITHUB_REPOSITORY_OWNER", "")),
     }
 
 
@@ -317,6 +321,20 @@ def main(argv=None) -> int:
             raise SubmissionError(f"대회 시작 전입니다. 시작: {fmt_local(start, cfg)}")
         if deadline and created > deadline:
             raise SubmissionError(f"제출 마감이 지났습니다. 마감: {fmt_local(deadline, cfg)}")
+        # 마감 판정은 이슈 생성 시각 기준이라, 마감 전에 만든 이슈의 첨부를 바꿔 마감 뒤에 다시 열면
+        # 늦은 제출이 마감 전 제출로 채점될 수 있습니다. 마감 뒤 재채점(다시 열기)은 저장소 소유자만 허용합니다.
+        # 이 경우 기존 채점 기록은 그대로 유지됩니다(아래 기록 교체 단계 전에 거부).
+        if (
+            ctx["source"] == "issue"
+            and ctx.get("action") == "reopened"
+            and deadline
+            and now_utc() > deadline
+            and (not ctx.get("repo_owner") or ctx.get("sender", "").lower() != ctx["repo_owner"].lower())
+        ):
+            raise SubmissionError(
+                "마감 후에는 제출 이슈를 다시 열어 재채점할 수 없습니다. 기존 채점 기록은 그대로 유지됩니다. "
+                "문제가 있으면 교수자에게 문의해 주세요."
+            )
 
         # 참가자 확인
         roster = load_roster()
