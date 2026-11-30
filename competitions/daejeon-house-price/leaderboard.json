@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T10:14:01+00:00",
+ "updated_at": "2026-11-30T10:19:34+00:00",
  "finalized": false,
- "next_id": 1056,
+ "next_id": 1057,
  "submissions": [
   {
    "id": 1,
@@ -24162,6 +24162,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1056,
+   "source": "issue",
+   "number": 1471,
+   "url": "https://github.com/gisup89/competition/issues/1471",
+   "github": "fjfjdidi4-lgtm",
+   "submitter": "fjfjdidi4",
+   "participant_key": "team:fjfjdidi4",
+   "participant_type": "team",
+   "display": "fjfjdidi4",
+   "members": [
+    "fjfjdidi4"
+   ],
+   "created_at": "2026-11-30T10:19:15+00:00",
+   "filename": "submission_daejeon-house-price_202611301019.csv",
+   "sha256": "26bf1f15c1b28639c0099efb1f7537c48bb90ef4b8392bfd1709e55b82b08398",
+   "public_score": 2776.0873712254,
+   "private_enc": "gAAAAABrDU22lXxC4hlwiWzyOcDNFSc591x9MZ6rDEyU2c5JaP5l19l35TJkVZ5W5GbjBGV3LYOoEa6oIfbR4wavGjEpPhXaXitSpyKh0IaDxWDv5WCBs-jD0Hvw9sUSw8hbXcVN52QP",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -24352,6 +24374,21 @@
    "rank": 12
   },
   {
+   "key": "team:fjfjdidi4",
+   "display": "fjfjdidi4",
+   "type": "team",
+   "members": [
+    "fjfjdidi4"
+   ],
+   "best_public": 2776.0873712254,
+   "best_submission_id": 1056,
+   "best_at": "2026-11-30T10:19:15+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1471",
+   "n_submissions": 13,
+   "last_at": "2026-11-30T10:19:15+00:00",
+   "rank": 13
+  },
+  {
    "key": "team:Hyeonmuk Kang",
    "display": "Hyeonmuk Kang",
    "type": "team",
@@ -24364,21 +24401,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/1452",
    "n_submissions": 31,
    "last_at": "2026-11-30T02:03:18+00:00",
-   "rank": 13
-  },
-  {
-   "key": "team:fjfjdidi4",
-   "display": "fjfjdidi4",
-   "type": "team",
-   "members": [
-    "fjfjdidi4"
-   ],
-   "best_public": 2777.6118946056,
-   "best_submission_id": 1030,
-   "best_at": "2026-11-29T14:12:01+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1435",
-   "n_submissions": 12,
-   "last_at": "2026-11-29T14:12:01+00:00",
    "rank": 14
   },
   {
