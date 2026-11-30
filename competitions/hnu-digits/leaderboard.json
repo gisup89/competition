@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-11-30T11:29:46+00:00",
+ "updated_at": "2026-11-30T12:14:20+00:00",
  "finalized": false,
- "next_id": 356,
+ "next_id": 357,
  "submissions": [
   {
    "id": 1,
@@ -8156,6 +8156,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 356,
+   "source": "issue",
+   "number": 1478,
+   "url": "https://github.com/gisup89/competition/issues/1478",
+   "github": "leesooin1438-dev",
+   "submitter": "트로이경마4",
+   "participant_key": "team:트로이경마",
+   "participant_type": "team",
+   "display": "트로이경마",
+   "members": [
+    "경마1",
+    "경마2",
+    "트로이경마4",
+    "트로이경마3"
+   ],
+   "created_at": "2026-11-30T12:13:57+00:00",
+   "filename": "submission_hnu-digits_202611301213.csv",
+   "sha256": "46b3151e06e6e738c2701348ad869ea72b61b4857c8c21b74db5002c7e642c7c",
+   "public_score": 0.9931153184,
+   "private_enc": "gAAAAABrDWicwoeRuQ5gzk1NcNOOXJf4Wux-bWMNyxjfgHXk7vHkBmEzoCST6nfXrrtEB1JrVUI4CLj-1rtJfCzqO8ixrX0ZpCBfQxa_DDiC_t8oLr52vWhTS-aN6AeZfzYC06hexC6L",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8283,8 +8308,8 @@
    "best_submission_id": 233,
    "best_at": "2026-11-24T14:08:10+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1098",
-   "n_submissions": 37,
-   "last_at": "2026-11-30T07:21:45+00:00",
+   "n_submissions": 38,
+   "last_at": "2026-11-30T12:13:57+00:00",
    "rank": 8
   },
   {
