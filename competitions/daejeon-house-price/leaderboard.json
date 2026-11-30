@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T10:58:29+00:00",
+ "updated_at": "2026-11-30T11:01:24+00:00",
  "finalized": false,
- "next_id": 1061,
+ "next_id": 1062,
  "submissions": [
   {
    "id": 1,
@@ -24272,6 +24272,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1061,
+   "source": "issue",
+   "number": 1476,
+   "url": "https://github.com/gisup89/competition/issues/1476",
+   "github": "fjfjdidi4-lgtm",
+   "submitter": "fjfjdidi4",
+   "participant_key": "team:fjfjdidi4",
+   "participant_type": "team",
+   "display": "fjfjdidi4",
+   "members": [
+    "fjfjdidi4"
+   ],
+   "created_at": "2026-11-30T11:01:05+00:00",
+   "filename": "submission_daejeon-house-price_202611301100.csv",
+   "sha256": "70364c52837253120f108fd5034a0b1400264cd3e22ad16ec5c0342749c25615",
+   "public_score": 2776.5543574416,
+   "private_enc": "gAAAAABrDVeERv0DRJy9tv90yi3qsgT0F642bzP6tyHdPBLZCF4InYdxAjAqSzuCAA00gUZ1pHanbiLKtwj6ohKieYW2D4-JrAnQo1iZw7KkcTbOAkvwRF5mXOD4inWSZvoyKHfKSYQu",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -24472,8 +24494,8 @@
    "best_submission_id": 1056,
    "best_at": "2026-11-30T10:19:15+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1471",
-   "n_submissions": 16,
-   "last_at": "2026-11-30T10:58:03+00:00",
+   "n_submissions": 17,
+   "last_at": "2026-11-30T11:01:05+00:00",
    "rank": 13
   },
   {
