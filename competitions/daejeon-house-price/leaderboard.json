@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-29T21:36:54+00:00",
+ "updated_at": "2026-11-30T01:19:03+00:00",
  "finalized": false,
- "next_id": 1041,
+ "next_id": 1042,
  "submissions": [
   {
    "id": 1,
@@ -23817,6 +23817,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1041,
+   "source": "issue",
+   "number": 1449,
+   "url": "https://github.com/gisup89/competition/issues/1449",
+   "github": "dhflxjf12-maker",
+   "submitter": "Yulia",
+   "participant_key": "team:Yulia",
+   "participant_type": "team",
+   "display": "Yulia",
+   "members": [
+    "Yulia"
+   ],
+   "created_at": "2026-11-30T01:18:37+00:00",
+   "filename": "submission_daejeon-house-price_202611300118.csv",
+   "sha256": "0c7578f89f6acf8b4128adb5824933677fc48a1a814843dc9f9407c9599aa41a",
+   "public_score": 2836.4155582158,
+   "private_enc": "gAAAAABrDM8HuNSmEM_GAYz32VbvVhRpIF33w-svcXvfwaUrFz8nnjFNMNYl5wQ2_zbx6UoYpeKfBYhhOqm_tGwbwpYc7OEZBokKBoGKuU-wKfrYM26paMsiVhQ1wO0zbAScbDQ2Ujpe",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -24220,8 +24242,8 @@
    "best_submission_id": 226,
    "best_at": "2026-11-13T05:29:16+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/256",
-   "n_submissions": 12,
-   "last_at": "2026-11-27T01:38:10+00:00",
+   "n_submissions": 13,
+   "last_at": "2026-11-30T01:18:37+00:00",
    "rank": 26
   },
   {
