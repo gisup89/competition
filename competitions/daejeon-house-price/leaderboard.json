@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T21:12:55+00:00",
+ "updated_at": "2026-11-30T21:25:40+00:00",
  "finalized": false,
- "next_id": 1106,
+ "next_id": 1107,
  "submissions": [
   {
    "id": 1,
@@ -25312,6 +25312,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1106,
+   "source": "issue",
+   "number": 1532,
+   "url": "https://github.com/gisup89/competition/issues/1532",
+   "github": "junsh34-afk",
+   "submitter": "지우개",
+   "participant_key": "team:지우개",
+   "participant_type": "team",
+   "display": "지우개",
+   "members": [
+    "지우개"
+   ],
+   "created_at": "2026-11-30T21:25:17+00:00",
+   "filename": "submission_daejeon-house-price_202611302124.csv",
+   "sha256": "3952c426b7381d5fde5d7e03100f2d0b3e635ea5b50ff60c9d46f542d50670f9",
+   "public_score": 2787.4246725449,
+   "private_enc": "gAAAAABrDenUcPUFPySEGATwff1hJomi-OeTPGVPCqP1euAaGU_0IgHgm5wNXsw42gkQ2jAMLzHSO1_304N08-Rgz01CwxhJlTbEl_TNp6I1NJYkSzECEbLBKjqFtQB1P0VVj1V3rabX",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -25648,6 +25670,21 @@
    "rank": 21
   },
   {
+   "key": "team:지우개",
+   "display": "지우개",
+   "type": "team",
+   "members": [
+    "지우개"
+   ],
+   "best_public": 2787.4246725449,
+   "best_submission_id": 1106,
+   "best_at": "2026-11-30T21:25:17+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1532",
+   "n_submissions": 11,
+   "last_at": "2026-11-30T21:25:17+00:00",
+   "rank": 22
+  },
+  {
    "key": "team:캥거루근육단단",
    "display": "캥거루근육단단",
    "type": "team",
@@ -25660,21 +25697,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/373",
    "n_submissions": 28,
    "last_at": "2026-11-30T14:17:01+00:00",
-   "rank": 22
-  },
-  {
-   "key": "team:지우개",
-   "display": "지우개",
-   "type": "team",
-   "members": [
-    "지우개"
-   ],
-   "best_public": 2793.9229068933,
-   "best_submission_id": 1104,
-   "best_at": "2026-11-30T20:49:23+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1530",
-   "n_submissions": 10,
-   "last_at": "2026-11-30T20:49:23+00:00",
    "rank": 23
   },
   {
