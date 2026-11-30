@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T02:03:46+00:00",
+ "updated_at": "2026-11-30T06:19:23+00:00",
  "finalized": false,
- "next_id": 1048,
+ "next_id": 1049,
  "submissions": [
   {
    "id": 1,
@@ -23971,6 +23971,31 @@
    "note": "29",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1048,
+   "source": "issue",
+   "number": 1457,
+   "url": "https://github.com/gisup89/competition/issues/1457",
+   "github": "minkyu06",
+   "submitter": "min",
+   "participant_key": "team:정 확 한",
+   "participant_type": "team",
+   "display": "정 확 한",
+   "members": [
+    "min",
+    "cho",
+    "인용이",
+    "ungtaekang1"
+   ],
+   "created_at": "2026-11-30T06:18:55+00:00",
+   "filename": "submission_daejeon-house-price_202611300618.csv",
+   "sha256": "22ef848c9af174df4eb9dd8e2fa02131d16c8c285662948e5991229b036f6335",
+   "public_score": 2778.5622004306,
+   "private_enc": "gAAAAABrDRVrKMcluwU6mhppOTuHm3pT31Idu9ADZSRyGFwF5WfCb10Z-V0KCWO3Tyw26oR8yzZkoNBCBjkEbRR1GkiS9bkafKXRu2bOvLjaS4ma8aUtvAURYSsJgGZkqu2dUQztSAwj",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -24191,6 +24216,24 @@
    "rank": 14
   },
   {
+   "key": "team:정 확 한",
+   "display": "정 확 한",
+   "type": "team",
+   "members": [
+    "min",
+    "cho",
+    "인용이",
+    "ungtaekang1"
+   ],
+   "best_public": 2778.5622004306,
+   "best_submission_id": 1048,
+   "best_at": "2026-11-30T06:18:55+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1457",
+   "n_submissions": 35,
+   "last_at": "2026-11-30T06:18:55+00:00",
+   "rank": 15
+  },
+  {
    "key": "team:트로이경마",
    "display": "트로이경마",
    "type": "team",
@@ -24206,7 +24249,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1010",
    "n_submissions": 103,
    "last_at": "2026-11-29T21:36:31+00:00",
-   "rank": 15
+   "rank": 16
   },
   {
    "key": "team:홍성민왕국",
@@ -24223,24 +24266,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/407",
    "n_submissions": 48,
    "last_at": "2026-11-27T08:48:21+00:00",
-   "rank": 16
-  },
-  {
-   "key": "team:정 확 한",
-   "display": "정 확 한",
-   "type": "team",
-   "members": [
-    "min",
-    "cho",
-    "인용이",
-    "ungtaekang1"
-   ],
-   "best_public": 2782.8933676793,
-   "best_submission_id": 559,
-   "best_at": "2026-11-18T05:25:42+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/652",
-   "n_submissions": 34,
-   "last_at": "2026-11-24T16:35:21+00:00",
    "rank": 17
   },
   {
