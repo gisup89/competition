@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T02:01:40+00:00",
+ "updated_at": "2026-11-30T02:02:05+00:00",
  "finalized": false,
- "next_id": 1044,
+ "next_id": 1045,
  "submissions": [
   {
    "id": 1,
@@ -23883,6 +23883,28 @@
    "note": "25",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1044,
+   "source": "issue",
+   "number": 1452,
+   "url": "https://github.com/gisup89/competition/issues/1452",
+   "github": "kanghm5141-tech",
+   "submitter": "Hyeonmuk Kang",
+   "participant_key": "team:Hyeonmuk Kang",
+   "participant_type": "team",
+   "display": "Hyeonmuk Kang",
+   "members": [
+    "Hyeonmuk Kang"
+   ],
+   "created_at": "2026-11-30T02:01:43+00:00",
+   "filename": "submission_daejeon-house-price_202611300201.csv",
+   "sha256": "4b94984562e99c7e4fcdfc9c268ffe20ad373a80eb4b37b81ab8e3f89dabe2e6",
+   "public_score": 2777.1727088803,
+   "private_enc": "gAAAAABrDNkd0KGNGvOQuPakoYeJHBxLIegotAuNIJvXkYCB_gHriL7MbiB8aLxFQfmfUBGD6sqr10EYz18sfXXMHx9CzVnHPq7fN1jjSibnhWB9Stfl9s9PjMiMfPY8Rmgv3Yxo4sHO",
+   "note": "26",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -24073,6 +24095,21 @@
    "rank": 12
   },
   {
+   "key": "team:Hyeonmuk Kang",
+   "display": "Hyeonmuk Kang",
+   "type": "team",
+   "members": [
+    "Hyeonmuk Kang"
+   ],
+   "best_public": 2777.1727088803,
+   "best_submission_id": 1044,
+   "best_at": "2026-11-30T02:01:43+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1452",
+   "n_submissions": 28,
+   "last_at": "2026-11-30T02:01:43+00:00",
+   "rank": 13
+  },
+  {
    "key": "team:fjfjdidi4",
    "display": "fjfjdidi4",
    "type": "team",
@@ -24085,7 +24122,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1435",
    "n_submissions": 12,
    "last_at": "2026-11-29T14:12:01+00:00",
-   "rank": 13
+   "rank": 14
   },
   {
    "key": "team:트로이경마",
@@ -24103,7 +24140,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1010",
    "n_submissions": 103,
    "last_at": "2026-11-29T21:36:31+00:00",
-   "rank": 14
+   "rank": 15
   },
   {
    "key": "team:홍성민왕국",
@@ -24120,7 +24157,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/407",
    "n_submissions": 48,
    "last_at": "2026-11-27T08:48:21+00:00",
-   "rank": 15
+   "rank": 16
   },
   {
    "key": "team:정 확 한",
@@ -24138,7 +24175,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/652",
    "n_submissions": 34,
    "last_at": "2026-11-24T16:35:21+00:00",
-   "rank": 16
+   "rank": 17
   },
   {
    "key": "team:TEST_재형",
@@ -24153,7 +24190,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/153",
    "n_submissions": 12,
    "last_at": "2026-11-16T14:40:55+00:00",
-   "rank": 17
+   "rank": 18
   },
   {
    "key": "team:TEST_지영",
@@ -24168,7 +24205,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/485",
    "n_submissions": 45,
    "last_at": "2026-11-18T04:36:16+00:00",
-   "rank": 18
+   "rank": 19
   },
   {
    "key": "team:hk00",
@@ -24183,7 +24220,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1072",
    "n_submissions": 4,
    "last_at": "2026-11-24T05:48:11+00:00",
-   "rank": 19
+   "rank": 20
   },
   {
    "key": "team:캥거루근육단단",
@@ -24198,21 +24235,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/373",
    "n_submissions": 26,
    "last_at": "2026-11-28T15:14:40+00:00",
-   "rank": 20
-  },
-  {
-   "key": "team:Hyeonmuk Kang",
-   "display": "Hyeonmuk Kang",
-   "type": "team",
-   "members": [
-    "Hyeonmuk Kang"
-   ],
-   "best_public": 2795.3365665635,
-   "best_submission_id": 1043,
-   "best_at": "2026-11-30T02:01:12+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1451",
-   "n_submissions": 27,
-   "last_at": "2026-11-30T02:01:12+00:00",
    "rank": 21
   },
   {
