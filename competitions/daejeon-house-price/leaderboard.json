@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T22:46:40+00:00",
+ "updated_at": "2026-11-30T22:47:21+00:00",
  "finalized": false,
- "next_id": 1110,
+ "next_id": 1111,
  "submissions": [
   {
    "id": 1,
@@ -25403,6 +25403,28 @@
    "note": "Z2",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1110,
+   "source": "issue",
+   "number": 1536,
+   "url": "https://github.com/gisup89/competition/issues/1536",
+   "github": "kanghm5141-tech",
+   "submitter": "Hyeonmuk Kang",
+   "participant_key": "team:Hyeonmuk Kang",
+   "participant_type": "team",
+   "display": "Hyeonmuk Kang",
+   "members": [
+    "Hyeonmuk Kang"
+   ],
+   "created_at": "2026-11-30T22:46:58+00:00",
+   "filename": "submission_daejeon-house-price_202611302246.enc.1.csv",
+   "sha256": "61d287dbf99f4ead02be8541f0093a531263f61beaa8674b51a24693501b19bb",
+   "public_score": 2844.0124039296,
+   "private_enc": "gAAAAABrDfz5A3GKl47qMyWDqrhsjCBMSxZEBdgeRexfcP9o741p-7e7Hrq3m0YYDqoqOIuE_HQrTt35n8iKGpprLGiRmm6dQ1NnPwsaAT0M5Uj8KIjKdFGQvXKrq7D7J4jF-Xp9ccEW",
+   "note": "Z3",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -25636,8 +25658,8 @@
    "best_submission_id": 1044,
    "best_at": "2026-11-30T02:01:43+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1452",
-   "n_submissions": 34,
-   "last_at": "2026-11-30T22:46:19+00:00",
+   "n_submissions": 35,
+   "last_at": "2026-11-30T22:46:58+00:00",
    "rank": 15
   },
   {
