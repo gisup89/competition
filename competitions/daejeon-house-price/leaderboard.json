@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T16:45:15+00:00",
+ "updated_at": "2026-11-30T16:47:03+00:00",
  "finalized": false,
- "next_id": 1091,
+ "next_id": 1092,
  "submissions": [
   {
    "id": 1,
@@ -24967,6 +24967,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1091,
+   "source": "issue",
+   "number": 1516,
+   "url": "https://github.com/gisup89/competition/issues/1516",
+   "github": "leeminjun7145-glitch",
+   "submitter": "Minjun Lee",
+   "participant_key": "team:도스마스",
+   "participant_type": "team",
+   "display": "도스마스",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "created_at": "2026-11-30T16:46:33+00:00",
+   "filename": "submission_daejeon-house-price_202611301645.csv",
+   "sha256": "5867c8353aacb5c6164df8aa95d2f2e1fabe49fcdc3e9ba9a6ede6eb30621ddb",
+   "public_score": 2818.4092337783,
+   "private_enc": "gAAAAABrDaiHbadsuFYSZ3hXNf7tp7wwWPeJXpNbFubhZdgD0aXvhLqSaV1v21G0YFXpjSWNRHBC6CfSnKtGlhAVwdSIp0HhC8Oxf5xprOCRRFxGsEZImlYCasYdqCyvEGcZbgJln6D5",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -25298,8 +25323,8 @@
    "best_submission_id": 1075,
    "best_at": "2026-11-30T15:09:00+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1495",
-   "n_submissions": 18,
-   "last_at": "2026-11-30T16:01:33+00:00",
+   "n_submissions": 19,
+   "last_at": "2026-11-30T16:46:33+00:00",
    "rank": 21
   },
   {
