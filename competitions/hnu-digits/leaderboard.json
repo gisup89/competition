@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-11-30T09:57:48+00:00",
+ "updated_at": "2026-11-30T11:29:46+00:00",
  "finalized": false,
- "next_id": 355,
+ "next_id": 356,
  "submissions": [
   {
    "id": 1,
@@ -8134,6 +8134,28 @@
    "note": "R11 15모델(VGG2·M5 2·M7 1, 시드3) 조합: c5_best36_r11m5m7_w40",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 355,
+   "source": "issue",
+   "number": 1477,
+   "url": "https://github.com/gisup89/competition/issues/1477",
+   "github": "71mhae",
+   "submitter": "71M",
+   "participant_key": "team:71M",
+   "participant_type": "team",
+   "display": "71M",
+   "members": [
+    "71M"
+   ],
+   "created_at": "2026-11-30T11:29:15+00:00",
+   "filename": "submission_hnu-digits_202611301128.csv",
+   "sha256": "9bb9f0f970f023b1f44b63f9ec0a059a3b2f79ebc638a34bd100e9336a3fa3cc",
+   "public_score": 0.9836488812,
+   "private_enc": "gAAAAABrDV4q0F5XNvF6rlv7oARSGDh2Bcbjo4N98nBuTEXP0V1tIOzESHVzoPLGMF3ftuqkEvkZgXkiuVMnUrXgaefMnw9ooJVCo2PfRs4NEcNU_0LzxQD-XU3KGdsmZvEeZz4GTcNl",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8340,8 +8362,8 @@
    "best_submission_id": 252,
    "best_at": "2026-11-25T06:27:11+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1155",
-   "n_submissions": 22,
-   "last_at": "2026-11-26T05:21:03+00:00",
+   "n_submissions": 23,
+   "last_at": "2026-11-30T11:29:15+00:00",
    "rank": 13
   },
   {
