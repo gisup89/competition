@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-11-30T09:54:04+00:00",
+ "updated_at": "2026-11-30T09:54:58+00:00",
  "finalized": false,
- "next_id": 351,
+ "next_id": 352,
  "submissions": [
   {
    "id": 1,
@@ -8046,6 +8046,28 @@
    "note": "R11 15모델(VGG2·M5 2·M7 1, 시드3) 조합: c1_best36_r11x15_w40",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 351,
+   "source": "issue",
+   "number": 1465,
+   "url": "https://github.com/gisup89/competition/issues/1465",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-11-30T09:54:36+00:00",
+   "filename": "02_best36_r11x15_w60.csv.csv",
+   "sha256": "22a6199e34c2211857101e538a0aa04b595922d81c46b82b0a33fcb43e6f61cc",
+   "public_score": 0.9948364888,
+   "private_enc": "gAAAAABrDUfyfJdoR6FWF96Vlwa0WpX1SOthHYto1F-2KwHFwgiJNNnKzrIOCKLAYRCDUYvVqzpIxNFfOrCSXH-xBG15iTX_7lkZfFYq-2uJkSzv6b3ZncPyJoS4Vys8rbOhE6NuIO8s",
+   "note": "R11 15모델(VGG2·M5 2·M7 1, 시드3) 조합: c2_best36_r11x15_w60",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8125,8 +8147,8 @@
    "best_submission_id": 334,
    "best_at": "2026-11-29T07:07:01+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1411",
-   "n_submissions": 61,
-   "last_at": "2026-11-30T09:53:39+00:00",
+   "n_submissions": 62,
+   "last_at": "2026-11-30T09:54:36+00:00",
    "rank": 5
   },
   {
