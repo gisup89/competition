@@ -3,9 +3,9 @@
  "metric": "rmse",
  "metric_name": "RMSE",
  "higher_is_better": false,
- "updated_at": "2026-11-30T14:40:36+00:00",
+ "updated_at": "2026-11-30T15:09:23+00:00",
  "finalized": false,
- "next_id": 1075,
+ "next_id": 1076,
  "submissions": [
   {
    "id": 1,
@@ -24586,6 +24586,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 1075,
+   "source": "issue",
+   "number": 1495,
+   "url": "https://github.com/gisup89/competition/issues/1495",
+   "github": "sonyerin12341231-cloud",
+   "submitter": "예예",
+   "participant_key": "team:도스마스",
+   "participant_type": "team",
+   "display": "도스마스",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "created_at": "2026-11-30T15:09:00+00:00",
+   "filename": "submission_daejeon-house-price_202611301508.csv",
+   "sha256": "4f5baa53b700edf1267a4ee8545ac451349c0e0528a0a1c68689d4d35cad4c28",
+   "public_score": 2787.5710240321,
+   "private_enc": "gAAAAABrDZGj6QqcHq7iq0hiptZiMVXm8WSGqB3EiJ51CYA5wJ9ycDG-6kuZgveS48fINJWJ19XXzjFjfX7FI7NgW2qpMghSxJZJo8lAMRVW7TMwjXYUTDPy5GE-scdKXSSFdriohN3f",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -24904,6 +24929,24 @@
    "rank": 20
   },
   {
+   "key": "team:도스마스",
+   "display": "도스마스",
+   "type": "team",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "best_public": 2787.5710240321,
+   "best_submission_id": 1075,
+   "best_at": "2026-11-30T15:09:00+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1495",
+   "n_submissions": 17,
+   "last_at": "2026-11-30T15:09:00+00:00",
+   "rank": 21
+  },
+  {
    "key": "team:캥거루근육단단",
    "display": "캥거루근육단단",
    "type": "team",
@@ -24916,7 +24959,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/373",
    "n_submissions": 28,
    "last_at": "2026-11-30T14:17:01+00:00",
-   "rank": 21
+   "rank": 22
   },
   {
    "key": "team:지우개",
@@ -24931,7 +24974,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1408",
    "n_submissions": 6,
    "last_at": "2026-11-29T06:40:04+00:00",
-   "rank": 22
+   "rank": 23
   },
   {
    "key": "team:내닉네임뭐냐",
@@ -24946,7 +24989,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/764",
    "n_submissions": 16,
    "last_at": "2026-11-27T16:50:56+00:00",
-   "rank": 23
+   "rank": 24
   },
   {
    "key": "team:잘게요",
@@ -24961,24 +25004,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/932",
    "n_submissions": 6,
    "last_at": "2026-11-23T14:47:34+00:00",
-   "rank": 24
-  },
-  {
-   "key": "team:도스마스",
-   "display": "도스마스",
-   "type": "team",
-   "members": [
-    "minkyu park",
-    "채채",
-    "예예",
-    "Minjun Lee"
-   ],
-   "best_public": 2804.717580988,
-   "best_submission_id": 1070,
-   "best_at": "2026-11-30T14:26:55+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1488",
-   "n_submissions": 16,
-   "last_at": "2026-11-30T14:26:55+00:00",
    "rank": 25
   },
   {
