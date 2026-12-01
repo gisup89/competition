@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-01T06:56:09+00:00",
+ "updated_at": "2026-12-01T07:05:58+00:00",
  "finalized": false,
- "next_id": 371,
+ "next_id": 372,
  "submissions": [
   {
    "id": 1,
@@ -8502,6 +8502,29 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 371,
+   "source": "issue",
+   "number": 1544,
+   "url": "https://github.com/gisup89/competition/issues/1544",
+   "github": "Ts-ux17",
+   "submitter": "1s17",
+   "participant_key": "team:Tutle",
+   "participant_type": "team",
+   "display": "Tutle",
+   "members": [
+    "1s17",
+    "Cocomelon"
+   ],
+   "created_at": "2026-12-01T07:05:35+00:00",
+   "filename": "submission_hnu-digits_202612010705.csv",
+   "sha256": "2a298fe16f35360f2bc98e77f34bd61357c530df1c74519d6a1b61e4d3945fea",
+   "public_score": 0.9922547332,
+   "private_enc": "gAAAAABrDnHW1vKhO7rhv72j36olAgs-EvPmYoUsloTglemdWjCQGqsp1EQBacZr5TXDQDg9Ja_n7TzyoWS7gR2IBkYr3ZmBCKY_d7V4bBN6Z5CGH8GUi52zfe9vxsB7P-WOMAeN75Be",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8634,6 +8657,22 @@
    "rank": 8
   },
   {
+   "key": "team:Tutle",
+   "display": "Tutle",
+   "type": "team",
+   "members": [
+    "1s17",
+    "Cocomelon"
+   ],
+   "best_public": 0.9922547332,
+   "best_submission_id": 371,
+   "best_at": "2026-12-01T07:05:35+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1544",
+   "n_submissions": 18,
+   "last_at": "2026-12-01T07:05:35+00:00",
+   "rank": 9
+  },
+  {
    "key": "team:TEST_하윤",
    "display": "TEST_하윤",
    "type": "team",
@@ -8646,7 +8685,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/976",
    "n_submissions": 36,
    "last_at": "2026-11-28T07:24:44+00:00",
-   "rank": 9
+   "rank": 10
   },
   {
    "key": "team:홍성민왕국",
@@ -8663,22 +8702,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/858",
    "n_submissions": 28,
    "last_at": "2026-12-01T06:55:39+00:00",
-   "rank": 10
-  },
-  {
-   "key": "team:Tutle",
-   "display": "Tutle",
-   "type": "team",
-   "members": [
-    "1s17",
-    "Cocomelon"
-   ],
-   "best_public": 0.987091222,
-   "best_submission_id": 217,
-   "best_at": "2026-11-24T04:27:16+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1063",
-   "n_submissions": 17,
-   "last_at": "2026-12-01T03:26:44+00:00",
    "rank": 11
   },
   {
