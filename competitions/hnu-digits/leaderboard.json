@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-01T07:16:42+00:00",
+ "updated_at": "2026-12-01T07:17:34+00:00",
  "finalized": false,
- "next_id": 373,
+ "next_id": 374,
  "submissions": [
   {
    "id": 1,
@@ -8547,6 +8547,28 @@
    "note": "R11 ARDIS/CVL×6 조합: d1_best36_r11x6_w40",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 373,
+   "source": "issue",
+   "number": 1546,
+   "url": "https://github.com/gisup89/competition/issues/1546",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-12-01T07:17:15+00:00",
+   "filename": "02_best36_r11x3x6_w40.csv.csv",
+   "sha256": "8a4ee7c5e939bfbe736de14ddbb6ae91726f4f8c6c35c06c2316d708178b0464",
+   "public_score": 0.9939759036,
+   "private_enc": "gAAAAABrDnSOuYO6AKTyt6KuX2iq6gngJan8qVSU0Vy5b7YTKDIutG1xvFqK8riHj1rxzatM472h-xNphDWtjwW31zQPtSCnsKpR3z4OiaJj58VTyp_HHF76PTS8paN-1Fe-UOGw7P5V",
+   "note": "R11 ARDIS/CVL×6 조합: d2_best36_r11x3x6_w40",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8626,8 +8648,8 @@
    "best_submission_id": 334,
    "best_at": "2026-11-29T07:07:01+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1411",
-   "n_submissions": 66,
-   "last_at": "2026-12-01T07:16:18+00:00",
+   "n_submissions": 67,
+   "last_at": "2026-12-01T07:17:15+00:00",
    "rank": 5
   },
   {
