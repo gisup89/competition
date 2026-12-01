@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-01T07:20:06+00:00",
+ "updated_at": "2026-12-01T07:24:36+00:00",
  "finalized": false,
- "next_id": 377,
+ "next_id": 378,
  "submissions": [
   {
    "id": 1,
@@ -8635,6 +8635,28 @@
    "note": "R11 ARDIS/CVL×6 조합: d5_best36_r11x6_m5m7_w40",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 377,
+   "source": "issue",
+   "number": 1550,
+   "url": "https://github.com/gisup89/competition/issues/1550",
+   "github": "suhyunkang0803",
+   "submitter": "hk00",
+   "participant_key": "team:hk00",
+   "participant_type": "team",
+   "display": "hk00",
+   "members": [
+    "hk00"
+   ],
+   "created_at": "2026-12-01T07:24:13+00:00",
+   "filename": "submission_hnu-digits_202612010723.csv",
+   "sha256": "ec8ce42c39fc933aabf997584ecfb302238cace3b8cdbc45ba4e0bce1e6c3dbc",
+   "public_score": 0.9698795181,
+   "private_enc": "gAAAAABrDnY0GJQoKW0uuyNcdvoSlJhS706E50XCViaikz2NMG6Cqy53FEqgAviPXWfcCXQi0KUBP44LF6O-HnhBWUVUFHhg2LZxe-5JyVrC2xa0CMZqosSp5l7PKWNQE1o3H9m2iQts",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8922,8 +8944,8 @@
    "best_submission_id": 369,
    "best_at": "2026-12-01T06:51:35+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1542",
-   "n_submissions": 10,
-   "last_at": "2026-12-01T06:51:35+00:00",
+   "n_submissions": 11,
+   "last_at": "2026-12-01T07:24:13+00:00",
    "rank": 18
   },
   {
