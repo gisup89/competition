@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-01T08:20:12+00:00",
+ "updated_at": "2026-12-01T10:33:35+00:00",
  "finalized": false,
- "next_id": 381,
+ "next_id": 382,
  "submissions": [
   {
    "id": 1,
@@ -8724,6 +8724,30 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 381,
+   "source": "issue",
+   "number": 1554,
+   "url": "https://github.com/gisup89/competition/issues/1554",
+   "github": "seo-yoon2",
+   "submitter": "루나",
+   "participant_key": "team:마루킁킁",
+   "participant_type": "team",
+   "display": "마루킁킁",
+   "members": [
+    "치치",
+    "마루",
+    "루나"
+   ],
+   "created_at": "2026-12-01T10:33:08+00:00",
+   "filename": "submission_hnu-digits_202612011032.csv",
+   "sha256": "e0a0df79d494f9a3b22c4a0520f0e78403545ac633d51af6c9a98e2af4d435b1",
+   "public_score": 0.9879518072,
+   "private_enc": "gAAAAABrDqJ_CFTFCxe7ha5kV8KFslcGg0uOXUAhjVx5vg1bzceUk2_6L5sgcF2h_bKR0Y2aCbT6PRv_FK4zybSnpqwcTNEG_LTVMgo1WmpVpKSYfyc30fcpAqkBPc2Uzn-IzcNG8pSx",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -8788,8 +8812,8 @@
    "best_submission_id": 347,
    "best_at": "2026-11-29T15:48:19+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1443",
-   "n_submissions": 29,
-   "last_at": "2026-12-01T06:47:54+00:00",
+   "n_submissions": 30,
+   "last_at": "2026-12-01T10:33:08+00:00",
    "rank": 4
   },
   {
