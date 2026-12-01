@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-01T14:58:00+00:00",
+ "updated_at": "2026-12-01T14:59:42+00:00",
  "finalized": false,
- "next_id": 387,
+ "next_id": 388,
  "submissions": [
   {
    "id": 1,
@@ -8858,6 +8858,30 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 387,
+   "source": "issue",
+   "number": 1560,
+   "url": "https://github.com/gisup89/competition/issues/1560",
+   "github": "bubin-kim",
+   "submitter": "bubin",
+   "participant_key": "team:홍성민왕국",
+   "participant_type": "team",
+   "display": "홍성민왕국",
+   "members": [
+    "bubin",
+    "김태연",
+    "홍성민"
+   ],
+   "created_at": "2026-12-01T14:59:20+00:00",
+   "filename": "submission_hnu-digits_202612011459.csv",
+   "sha256": "adfe5cf5fa57f30be3375237357c34516cea27c3dba66b85af29ec4a4e07bef6",
+   "public_score": 0.9888123924,
+   "private_enc": "gAAAAABrDuDe9I4EgzDEfwG8Uu6v_v0B9OuY5mcjcmCG2iqLj4CMNumjkJ5WTv4hcKlDt0ZsKZdYtD7M3Gpg7VbChn7TJ5uJkZFY9BMO6_xXzq08HUTKhbJsdUBxKkLCtrken6Jf6ghg",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -9033,8 +9057,8 @@
    "best_submission_id": 139,
    "best_at": "2026-11-21T03:55:09+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/858",
-   "n_submissions": 28,
-   "last_at": "2026-12-01T06:55:39+00:00",
+   "n_submissions": 29,
+   "last_at": "2026-12-01T14:59:20+00:00",
    "rank": 11
   },
   {
