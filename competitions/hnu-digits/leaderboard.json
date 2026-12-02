@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-02T07:31:36+00:00",
+ "updated_at": "2026-12-02T07:48:52+00:00",
  "finalized": false,
- "next_id": 408,
+ "next_id": 409,
  "submissions": [
   {
    "id": 1,
@@ -9343,6 +9343,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 408,
+   "source": "issue",
+   "number": 1582,
+   "url": "https://github.com/gisup89/competition/issues/1582",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-12-02T07:48:29+00:00",
+   "filename": "01_e1_d3_r13_w70.csv.csv",
+   "sha256": "e903cfe07cb036864ee3d803a4cb0ce495455e01fa4d816f71fedf372e6ec2a4",
+   "public_score": 0.9939759036,
+   "private_enc": "gAAAAABrD81kGp9aHbban2r-OYm7RORA3nU2z13f5fGW-FXAB-uoQlzdQUP0rIdAfY-ei-CTrZ-AeOOGjSWZUZfgTmewMHhyvaTBSd1haLl2MXXgJ7rFu07oX9GQUQgBlmjqdyqaM8NI",
+   "note": "d3(최고 0.99484)0.7 + R13(CVL숫자열 FT 9개)0.3",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -9422,8 +9444,8 @@
    "best_submission_id": 334,
    "best_at": "2026-11-29T07:07:01+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1411",
-   "n_submissions": 70,
-   "last_at": "2026-12-01T07:19:47+00:00",
+   "n_submissions": 71,
+   "last_at": "2026-12-02T07:48:29+00:00",
    "rank": 5
   },
   {
