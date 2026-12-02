@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-02T01:33:44+00:00",
+ "updated_at": "2026-12-02T02:40:28+00:00",
  "finalized": false,
- "next_id": 396,
+ "next_id": 397,
  "submissions": [
   {
    "id": 1,
@@ -9070,6 +9070,31 @@
    "note": "full4",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 396,
+   "source": "issue",
+   "number": 1569,
+   "url": "https://github.com/gisup89/competition/issues/1569",
+   "github": "GYU-DDI",
+   "submitter": "minkyu park",
+   "participant_key": "team:도스마스",
+   "participant_type": "team",
+   "display": "도스마스",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "created_at": "2026-12-02T02:40:03+00:00",
+   "filename": "submission_hnu-digits_202612020239.csv",
+   "sha256": "17fb6f4c3f29b443345c236dfe9ce8920cd760e7def98bc529aac2add49443e3",
+   "public_score": 0.9879518072,
+   "private_enc": "gAAAAABrD4Ucv3lQ92ECkZ4wRhK9M22g00KEN-c6roBEC9aBJeEXHYubMJ5H_77w4IJxx7D0H-TyjdTVT9DMNFiSc-TtVTmU1x9Jsj-AjhxOLcvXO4FX_KGg4BKgtrqif8uEmaWpwIx_",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -9263,8 +9288,8 @@
    "best_submission_id": 391,
    "best_at": "2026-12-01T16:29:15+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1564",
-   "n_submissions": 7,
-   "last_at": "2026-12-01T17:55:06+00:00",
+   "n_submissions": 8,
+   "last_at": "2026-12-02T02:40:03+00:00",
    "rank": 12
   },
   {
