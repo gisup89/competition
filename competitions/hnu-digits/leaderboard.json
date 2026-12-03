@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-03T05:06:48+00:00",
+ "updated_at": "2026-12-03T05:20:51+00:00",
  "finalized": false,
- "next_id": 437,
+ "next_id": 438,
  "submissions": [
   {
    "id": 1,
@@ -10007,6 +10007,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 437,
+   "source": "issue",
+   "number": 1612,
+   "url": "https://github.com/gisup89/competition/issues/1612",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-12-03T05:20:25+00:00",
+   "filename": "01_f1_d3_r14_w80.csv.csv",
+   "sha256": "66b8371ef6da5c05b474d27a32bc710dd11652e48868efbf40b093cc89590653",
+   "public_score": 0.9939759036,
+   "private_enc": "gAAAAABrEPwzKLS7vIYNcGjXQWpbLc2NipfTcoWP1NLFxfgbBqTcyD2ibsc3HZ2TQZhvoQOmOxrQonRo5Vd_3JEs-8jXfi0QUIjRN2wuWAXq0Xh_JKxUm3WgSEXnUXfAtI-6vpsRYJMu",
+   "note": "d3(최고) 0.8 + R14(CVL숫자열 기본학습 VGG x3) 0.2",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -10086,8 +10108,8 @@
    "best_submission_id": 334,
    "best_at": "2026-11-29T07:07:01+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1411",
-   "n_submissions": 75,
-   "last_at": "2026-12-02T07:51:36+00:00",
+   "n_submissions": 76,
+   "last_at": "2026-12-03T05:20:25+00:00",
    "rank": 5
   },
   {
