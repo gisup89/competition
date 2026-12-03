@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-03T06:37:42+00:00",
+ "updated_at": "2026-12-03T06:44:27+00:00",
  "finalized": false,
- "next_id": 451,
+ "next_id": 452,
  "submissions": [
   {
    "id": 1,
@@ -10324,6 +10324,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 451,
+   "source": "issue",
+   "number": 1626,
+   "url": "https://github.com/gisup89/competition/issues/1626",
+   "github": "kanghm5141-tech",
+   "submitter": "Hyeonmuk Kang",
+   "participant_key": "team:Hyeonmuk Kang",
+   "participant_type": "team",
+   "display": "Hyeonmuk Kang",
+   "members": [
+    "Hyeonmuk Kang"
+   ],
+   "created_at": "2026-12-03T06:44:00+00:00",
+   "filename": "submission_hnu-digits_202612030643.csv",
+   "sha256": "945ee77146546dd62dc25ba5577fb04b1e3badc60862b3d193d39217a4b0a04d",
+   "public_score": 0.9931153184,
+   "private_enc": "gAAAAABrEQ_LgMzVfr6GMGmZNEw-ClQ0tEP24wz1zydHKY1byqX9wpxgRNWoR3y9FwBaHLb6X7rmY-Y1hn6fVWpQrGni4ZArs2YsFGbLH6t9ueygJqQk3dzREWevUWvXA9mlz2Zll9Ro",
+   "note": "1",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -10353,8 +10375,8 @@
    "best_submission_id": 394,
    "best_at": "2026-12-02T01:31:25+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1567",
-   "n_submissions": 13,
-   "last_at": "2026-12-03T05:30:28+00:00",
+   "n_submissions": 14,
+   "last_at": "2026-12-03T06:44:00+00:00",
    "rank": 2
   },
   {
