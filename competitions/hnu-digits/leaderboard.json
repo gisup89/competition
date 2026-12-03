@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-03T09:53:43+00:00",
+ "updated_at": "2026-12-03T10:04:37+00:00",
  "finalized": false,
- "next_id": 460,
+ "next_id": 461,
  "submissions": [
   {
    "id": 1,
@@ -10524,6 +10524,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 460,
+   "source": "issue",
+   "number": 1636,
+   "url": "https://github.com/gisup89/competition/issues/1636",
+   "github": "seungjoo-03",
+   "submitter": "TEST_승주",
+   "participant_key": "team:TEST_승주",
+   "participant_type": "team",
+   "display": "TEST_승주",
+   "members": [
+    "TEST_승주"
+   ],
+   "created_at": "2026-12-03T10:04:15+00:00",
+   "filename": "submission_hnu-digits_202612031004.csv",
+   "sha256": "a6afed987839dc21126123b8adcdea8a8f1d9775e08694aacb352ec335dcc392",
+   "public_score": 0.9965576592,
+   "private_enc": "gAAAAABrET612ky0OqfGwlnJNmHJe2RWCgXQvfwLina8xBqPbzrgvoyU5-cSeVfc606Y5pzssiiJQwEjx4_IsPREjnfKGIfvqjj7iqwkCHixsxiEEEYBxzSo12XLBvh9SEzXmkp-F3CY",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -10538,8 +10560,8 @@
    "best_submission_id": 104,
    "best_at": "2026-11-19T13:21:34+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/787",
-   "n_submissions": 19,
-   "last_at": "2026-12-03T09:14:47+00:00",
+   "n_submissions": 20,
+   "last_at": "2026-12-03T10:04:15+00:00",
    "rank": 1
   },
   {
