@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-04T04:47:58+00:00",
+ "updated_at": "2026-12-04T04:50:56+00:00",
  "finalized": false,
- "next_id": 494,
+ "next_id": 495,
  "submissions": [
   {
    "id": 1,
@@ -11284,6 +11284,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 494,
+   "source": "issue",
+   "number": 1670,
+   "url": "https://github.com/gisup89/competition/issues/1670",
+   "github": "dhflxjf12-maker",
+   "submitter": "Yulia",
+   "participant_key": "team:Yulia",
+   "participant_type": "team",
+   "display": "Yulia",
+   "members": [
+    "Yulia"
+   ],
+   "created_at": "2026-12-04T04:50:30+00:00",
+   "filename": "submission_hnu-digits_202612040450.csv",
+   "sha256": "abd98c286ad1f02a76efaaba9c8fb60cce26c156b2a8e2df891e2d7943758cdf",
+   "public_score": 0.9948364888,
+   "private_enc": "gAAAAABrEkawhTzSkmJ_AFtLlxuhgTVIIQ943OisjYeWVAeFa-tbTnbU3n1NeZsNb5xNcS__KzH4inovG3BTvBmjkOzYBW4EX34iLdYznC1k9WU7yHf8rLLAg-LOYpygUHLgxbUuv0mm",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -11368,6 +11390,21 @@
    "rank": 5
   },
   {
+   "key": "team:Yulia",
+   "display": "Yulia",
+   "type": "team",
+   "members": [
+    "Yulia"
+   ],
+   "best_public": 0.9948364888,
+   "best_submission_id": 494,
+   "best_at": "2026-12-04T04:50:30+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1670",
+   "n_submissions": 4,
+   "last_at": "2026-12-04T04:50:30+00:00",
+   "rank": 6
+  },
+  {
    "key": "team:TEST_재홍",
    "display": "TEST_재홍",
    "type": "team",
@@ -11380,7 +11417,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/701",
    "n_submissions": 10,
    "last_at": "2026-11-18T14:12:43+00:00",
-   "rank": 6
+   "rank": 7
   },
   {
    "key": "team:Tutle",
@@ -11396,21 +11433,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/1551",
    "n_submissions": 19,
    "last_at": "2026-12-01T07:41:04+00:00",
-   "rank": 7
-  },
-  {
-   "key": "team:Yulia",
-   "display": "Yulia",
-   "type": "team",
-   "members": [
-    "Yulia"
-   ],
-   "best_public": 0.9939759036,
-   "best_submission_id": 405,
-   "best_at": "2026-12-02T06:54:52+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1578",
-   "n_submissions": 3,
-   "last_at": "2026-12-02T06:54:52+00:00",
    "rank": 8
   },
   {
