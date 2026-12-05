@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-05T10:35:09+00:00",
+ "updated_at": "2026-12-05T11:29:12+00:00",
  "finalized": false,
- "next_id": 529,
+ "next_id": 530,
  "submissions": [
   {
    "id": 1,
@@ -12088,6 +12088,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 529,
+   "source": "issue",
+   "number": 1705,
+   "url": "https://github.com/gisup89/competition/issues/1705",
+   "github": "GYU-DDI",
+   "submitter": "minkyu park",
+   "participant_key": "team:도스마스",
+   "participant_type": "team",
+   "display": "도스마스",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "created_at": "2026-12-05T11:28:53+00:00",
+   "filename": "submission_hnu-digits_202612051128.csv",
+   "sha256": "377232acc421fd10dc342d24a4572a00124302ccd2c188fcc451d3dc2b6ec616",
+   "public_score": 0.991394148,
+   "private_enc": "gAAAAABrE_WIE3Ctuu_3I7vwttoL33t8_pQBp_SxE55ibY3SmW-OS0bdYPz_CGx3iygdLsUHEmhnddbTlU5ZcyCahyn3peMflrsM8s66iHv_j9qpomPOOY_cjWfOgl2r61P8DemKTOo5",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -12281,6 +12306,24 @@
    "rank": 12
   },
   {
+   "key": "team:도스마스",
+   "display": "도스마스",
+   "type": "team",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "best_public": 0.991394148,
+   "best_submission_id": 529,
+   "best_at": "2026-12-05T11:28:53+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1705",
+   "n_submissions": 13,
+   "last_at": "2026-12-05T11:28:53+00:00",
+   "rank": 13
+  },
+  {
    "key": "team:홍성민왕국",
    "display": "홍성민왕국",
    "type": "team",
@@ -12295,24 +12338,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/1572",
    "n_submissions": 37,
    "last_at": "2026-12-04T06:44:02+00:00",
-   "rank": 13
-  },
-  {
-   "key": "team:도스마스",
-   "display": "도스마스",
-   "type": "team",
-   "members": [
-    "minkyu park",
-    "채채",
-    "예예",
-    "Minjun Lee"
-   ],
-   "best_public": 0.9896729776,
-   "best_submission_id": 528,
-   "best_at": "2026-12-05T10:34:45+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1704",
-   "n_submissions": 12,
-   "last_at": "2026-12-05T10:34:45+00:00",
    "rank": 14
   },
   {
