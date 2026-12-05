@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-05T14:11:39+00:00",
+ "updated_at": "2026-12-05T14:34:56+00:00",
  "finalized": false,
- "next_id": 541,
+ "next_id": 542,
  "submissions": [
   {
    "id": 1,
@@ -12361,6 +12361,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 541,
+   "source": "issue",
+   "number": 1718,
+   "url": "https://github.com/gisup89/competition/issues/1718",
+   "github": "71mhae",
+   "submitter": "71M",
+   "participant_key": "team:71M",
+   "participant_type": "team",
+   "display": "71M",
+   "members": [
+    "71M"
+   ],
+   "created_at": "2026-12-05T14:34:30+00:00",
+   "filename": "submission_hnu-digits_202612051433.csv",
+   "sha256": "0e4f62da80169b9eff22e4726b8590919b74302437fd0ea0b9ddcaba84ee84ce",
+   "public_score": 0.9888123924,
+   "private_enc": "gAAAAABrFCEQPj2_gSWLwhPWspuSubd0DbeNynL9GHAh1YL3pu9n4lkh_XPf5YgBuNyyroiSfIF2ZICy-r0tKVaUEd7d0WKbF4TrmEK5XcSasPftsuRtqjDU3cnKf3U66SQnvQhANsma",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -12614,8 +12636,8 @@
    "best_submission_id": 511,
    "best_at": "2026-12-05T06:02:12+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1687",
-   "n_submissions": 41,
-   "last_at": "2026-12-05T12:59:35+00:00",
+   "n_submissions": 42,
+   "last_at": "2026-12-05T14:34:30+00:00",
    "rank": 16
   },
   {
