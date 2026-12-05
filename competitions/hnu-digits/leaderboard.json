@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-05T15:00:01+00:00",
+ "updated_at": "2026-12-05T15:07:57+00:00",
  "finalized": false,
- "next_id": 550,
+ "next_id": 551,
  "submissions": [
   {
    "id": 1,
@@ -12567,6 +12567,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 550,
+   "source": "issue",
+   "number": 1727,
+   "url": "https://github.com/gisup89/competition/issues/1727",
+   "github": "semin04",
+   "submitter": "semin",
+   "participant_key": "team:semin",
+   "participant_type": "team",
+   "display": "semin",
+   "members": [
+    "semin"
+   ],
+   "created_at": "2026-12-05T15:07:38+00:00",
+   "filename": "submission_hnu-digits_202612051507.csv",
+   "sha256": "52102bcb04a70b8db26902bdcac46bb14a4882ccbd106a2c966b442557c0245c",
+   "public_score": 0.9690189329,
+   "private_enc": "gAAAAABrFCjN-7RNDmINKBPQcp3DoZ5ejAgwQz83t618gx5Kf8vNB6EOn6BTsMrlpBJ6t4rvjklNO0aeMN8hH-LD5-UBO1ZwmCHeKco7YN_cN7mGTCTNKU7E0GoMTd4HUE-_GwxObk5d",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -12955,12 +12977,12 @@
    "members": [
     "semin"
    ],
-   "best_public": 0.9681583477,
-   "best_submission_id": 505,
-   "best_at": "2026-12-04T14:35:30+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1681",
-   "n_submissions": 5,
-   "last_at": "2026-12-05T14:42:02+00:00",
+   "best_public": 0.9690189329,
+   "best_submission_id": 550,
+   "best_at": "2026-12-05T15:07:38+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1727",
+   "n_submissions": 6,
+   "last_at": "2026-12-05T15:07:38+00:00",
    "rank": 25
   },
   {
