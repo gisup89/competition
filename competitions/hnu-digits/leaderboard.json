@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-05T06:22:51+00:00",
+ "updated_at": "2026-12-05T06:37:56+00:00",
  "finalized": false,
- "next_id": 513,
+ "next_id": 514,
  "submissions": [
   {
    "id": 1,
@@ -11716,6 +11716,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 513,
+   "source": "issue",
+   "number": 1689,
+   "url": "https://github.com/gisup89/competition/issues/1689",
+   "github": "idseop",
+   "submitter": "TEST_동섭",
+   "participant_key": "team:TEST_동섭",
+   "participant_type": "team",
+   "display": "TEST_동섭",
+   "members": [
+    "TEST_동섭"
+   ],
+   "created_at": "2026-12-05T06:37:29+00:00",
+   "filename": "01_g1_d3_r15_w80.csv.csv",
+   "sha256": "f04dd6ea12fbbb9d611ca63026c5e254fd99d15af33d6b407e516b8136e29efe",
+   "public_score": 0.9948364888,
+   "private_enc": "gAAAAABrE7FEdVW0UbJk_9cYVUsB8ZjFtErZrMpkFYxmriBwrDBjgi7Bdwf9ZsKSnYViN5wAg-0Yb7rplVi9du2M6n1f3vK4vRxzH8Lxghx9do3zCBfB7cyER3Kc2qgGNEDQFuyMXVnb",
+   "note": "d3 0.8 + R15(DIDA 6만 기본학습 VGG x2) 0.2",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -11795,8 +11817,8 @@
    "best_submission_id": 334,
    "best_at": "2026-11-29T07:07:01+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1411",
-   "n_submissions": 80,
-   "last_at": "2026-12-03T05:23:55+00:00",
+   "n_submissions": 81,
+   "last_at": "2026-12-05T06:37:29+00:00",
    "rank": 5
   },
   {
