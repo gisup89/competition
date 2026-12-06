@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-06T08:29:37+00:00",
+ "updated_at": "2026-12-06T08:49:38+00:00",
  "finalized": false,
- "next_id": 569,
+ "next_id": 570,
  "submissions": [
   {
    "id": 1,
@@ -13005,6 +13005,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 569,
+   "source": "issue",
+   "number": 1746,
+   "url": "https://github.com/gisup89/competition/issues/1746",
+   "github": "ush030801-coder",
+   "submitter": "snowman",
+   "participant_key": "team:snowman",
+   "participant_type": "team",
+   "display": "snowman",
+   "members": [
+    "snowman"
+   ],
+   "created_at": "2026-12-06T08:49:16+00:00",
+   "filename": "submission_hnu-digits_202612060849.csv",
+   "sha256": "e9119206cc28519506b5fda6ed599a35726b091294f890c883a4636fa6769c36",
+   "public_score": 0.9879518072,
+   "private_enc": "gAAAAABrFSGivsaR0qp8WJCvB19RxCfougE79qOrT48hFS-NTUiWVfSyChwTFHhniQJhAA1iIG63Ygu6sV6haPZ4Hqav1IORuHxf2xOlYgXGvemzEbtedmUYj0NEr5IGavVHV4eMpy4w",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -13243,8 +13265,8 @@
    "best_submission_id": 538,
    "best_at": "2026-12-05T13:31:47+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1715",
-   "n_submissions": 5,
-   "last_at": "2026-12-05T14:55:49+00:00",
+   "n_submissions": 6,
+   "last_at": "2026-12-06T08:49:16+00:00",
    "rank": 15
   },
   {
