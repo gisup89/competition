@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-06T15:35:15+00:00",
+ "updated_at": "2026-12-06T16:15:11+00:00",
  "finalized": false,
- "next_id": 597,
+ "next_id": 598,
  "submissions": [
   {
    "id": 1,
@@ -13629,6 +13629,30 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 597,
+   "source": "issue",
+   "number": 1774,
+   "url": "https://github.com/gisup89/competition/issues/1774",
+   "github": "seongmin0531",
+   "submitter": "홍성민",
+   "participant_key": "team:홍성민왕국",
+   "participant_type": "team",
+   "display": "홍성민왕국",
+   "members": [
+    "bubin",
+    "김태연",
+    "홍성민"
+   ],
+   "created_at": "2026-12-06T16:14:53+00:00",
+   "filename": "submission_hnu-digits_202612061614.csv",
+   "sha256": "4aef830b88a552e18a396bc493335331b1e89b566e2b0c9b41e2cd12f560f34e",
+   "public_score": 0.9896729776,
+   "private_enc": "gAAAAABrFYoPaQCDz3bngOcLYSUcy-kk7oCbfCtz67AioA5kaTR_5FV-H1yd6vrZNP7JAw6Bexcd0OyvwxTQ9KMJAcQyWM_6CZ6lLs94IazXKs5pv2c7LE_ZrRr4BmZ6v1vhFtCsroWb",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -13852,8 +13876,8 @@
    "best_submission_id": 399,
    "best_at": "2026-12-02T04:22:37+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1572",
-   "n_submissions": 41,
-   "last_at": "2026-12-06T14:56:25+00:00",
+   "n_submissions": 42,
+   "last_at": "2026-12-06T16:14:53+00:00",
    "rank": 14
   },
   {
