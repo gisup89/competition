@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T15:32:22+00:00",
+ "updated_at": "2026-12-07T15:35:41+00:00",
  "finalized": false,
- "next_id": 661,
+ "next_id": 662,
  "submissions": [
   {
    "id": 1,
@@ -15064,6 +15064,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 661,
+   "source": "issue",
+   "number": 1841,
+   "url": "https://github.com/gisup89/competition/issues/1841",
+   "github": "junsh34-afk",
+   "submitter": "지우개",
+   "participant_key": "team:지우개",
+   "participant_type": "team",
+   "display": "지우개",
+   "members": [
+    "지우개"
+   ],
+   "created_at": "2026-12-07T15:35:16+00:00",
+   "filename": "submission_hnu-digits_202612071534.csv",
+   "sha256": "974c929c595632171279f85a8519a50ba0915d966f31da70b43739d490712dbe",
+   "public_score": 0.9569707401,
+   "private_enc": "gAAAAABrFtJN2E2I18uHfn_JukcdRkIroH1ENWKZo0bX-VJCKE74ALkmYgEbE2-u477bP3mWPbDbBy9RHg7G7KfUFzDx4eSFKzFHgAncIyTVUnycHivbxoSPI4x-PRl1bdT1dB_CTUu_",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -15515,12 +15537,12 @@
    "members": [
     "지우개"
    ],
-   "best_public": 0.9397590361,
-   "best_submission_id": 652,
-   "best_at": "2026-12-07T14:58:51+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1832",
-   "n_submissions": 1,
-   "last_at": "2026-12-07T14:58:51+00:00",
+   "best_public": 0.9569707401,
+   "best_submission_id": 661,
+   "best_at": "2026-12-07T15:35:16+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1841",
+   "n_submissions": 2,
+   "last_at": "2026-12-07T15:35:16+00:00",
    "rank": 29
   },
   {
