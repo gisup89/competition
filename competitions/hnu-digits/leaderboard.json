@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T16:46:55+00:00",
+ "updated_at": "2026-12-07T16:52:30+00:00",
  "finalized": false,
- "next_id": 675,
+ "next_id": 676,
  "submissions": [
   {
    "id": 1,
@@ -15382,6 +15382,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 675,
+   "source": "issue",
+   "number": 1855,
+   "url": "https://github.com/gisup89/competition/issues/1855",
+   "github": "fjfjdidi4-lgtm",
+   "submitter": "fjfjdidi4",
+   "participant_key": "team:fjfjdidi4",
+   "participant_type": "team",
+   "display": "fjfjdidi4",
+   "members": [
+    "fjfjdidi4"
+   ],
+   "created_at": "2026-12-07T16:52:05+00:00",
+   "filename": "submission_hnu-digits_202612071651.enc.1.csv",
+   "sha256": "ccaad74b8352cf2c671d38b9243d62a9987d0df71160b5fbb193ec99bad3a15b",
+   "public_score": 0.987091222,
+   "private_enc": "gAAAAABrFuROpOPrGwA8co5SS3BDPpmE32y9iZ1WVuvYsESXSmh6p9X5Gg9okoaLeLrCt_g7tR9RcqaFmDc8VW1jN_fgIbcJ3t1dYYESd4BLe4_7cKf0bRlRxVdKYE8oljo8Gw0bx5fk",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -15725,8 +15747,8 @@
    "best_submission_id": 518,
    "best_at": "2026-12-05T06:55:22+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1694",
-   "n_submissions": 20,
-   "last_at": "2026-12-07T13:52:11+00:00",
+   "n_submissions": 21,
+   "last_at": "2026-12-07T16:52:05+00:00",
    "rank": 22
   },
   {
