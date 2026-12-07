@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T20:40:32+00:00",
+ "updated_at": "2026-12-07T21:12:43+00:00",
  "finalized": false,
- "next_id": 683,
+ "next_id": 684,
  "submissions": [
   {
    "id": 1,
@@ -15558,6 +15558,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 683,
+   "source": "issue",
+   "number": 1864,
+   "url": "https://github.com/gisup89/competition/issues/1864",
+   "github": "mangyh060103-bit",
+   "submitter": "한빅",
+   "participant_key": "team:한빅",
+   "participant_type": "team",
+   "display": "한빅",
+   "members": [
+    "한빅"
+   ],
+   "created_at": "2026-12-07T21:12:18+00:00",
+   "filename": "submission_hnu-digits_202612072111.csv",
+   "sha256": "c96d95014ef520ac6237bfa2073a77674653e74fc2761f2652a5cfb764cdb110",
+   "public_score": 0.987091222,
+   "private_enc": "gAAAAABrFyFLDVhCcfxdq2cp8EHgsroBwHNgzCd1j8X-1fI_YPMxHe6Srx-U_eoDIEAZuKM9p4CW3CWK_8C8e8cCH1GNv4NfjgwL0b_NDx0KpjGfjbVTXO71iGWmEZ3fTx9TCEnPvrLN",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -15856,8 +15878,8 @@
    "best_submission_id": 560,
    "best_at": "2026-12-05T20:09:21+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1737",
-   "n_submissions": 26,
-   "last_at": "2026-12-07T19:50:51+00:00",
+   "n_submissions": 27,
+   "last_at": "2026-12-07T21:12:18+00:00",
    "rank": 19
   },
   {
