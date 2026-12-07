@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T14:32:30+00:00",
+ "updated_at": "2026-12-07T14:39:01+00:00",
  "finalized": false,
- "next_id": 647,
+ "next_id": 648,
  "submissions": [
   {
    "id": 1,
@@ -14744,6 +14744,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 647,
+   "source": "issue",
+   "number": 1827,
+   "url": "https://github.com/gisup89/competition/issues/1827",
+   "github": "leeminjun7145-glitch",
+   "submitter": "Minjun Lee",
+   "participant_key": "team:도스마스",
+   "participant_type": "team",
+   "display": "도스마스",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "created_at": "2026-12-07T14:38:35+00:00",
+   "filename": "submission_hnu-digits_202612071438.csv",
+   "sha256": "8904f59b7895e14116dd78f9783e788cf942ec898f2ce4e976496a8ac211f624",
+   "public_score": 0.9802065404,
+   "private_enc": "gAAAAABrFsUFK4H3Z7zWKGxKvnbuAWtC9Pm5ZeZuq6Neb0XlBqKIfLEfrHOSkY6v7j1LdyHQHSgJxfBB9r0lFLh6-AKoe_ACl4JWqSzHRgi99ygsxbAAIXfrQ10xLVTwaYagVwbx7GzS",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -14917,8 +14942,8 @@
    "best_submission_id": 603,
    "best_at": "2026-12-07T01:37:35+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1780",
-   "n_submissions": 20,
-   "last_at": "2026-12-07T01:37:35+00:00",
+   "n_submissions": 21,
+   "last_at": "2026-12-07T14:38:35+00:00",
    "rank": 11
   },
   {
