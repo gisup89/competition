@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T06:05:47+00:00",
+ "updated_at": "2026-12-07T06:12:32+00:00",
  "finalized": false,
- "next_id": 621,
+ "next_id": 622,
  "submissions": [
   {
    "id": 1,
@@ -14167,6 +14167,29 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 621,
+   "source": "issue",
+   "number": 1801,
+   "url": "https://github.com/gisup89/competition/issues/1801",
+   "github": "Ts-ux17",
+   "submitter": "1s17",
+   "participant_key": "team:Tutle",
+   "participant_type": "team",
+   "display": "Tutle",
+   "members": [
+    "1s17",
+    "Cocomelon"
+   ],
+   "created_at": "2026-12-07T06:12:13+00:00",
+   "filename": "submission_hnu-digits_202612070611.csv",
+   "sha256": "9b7c0aaa14eb1a67e382d149d95b66d5e9339bd89246baabd6b7fb6508594006",
+   "public_score": 0.9939759036,
+   "private_enc": "gAAAAABrFk5QKE1CIBI3E329V8zMTArZGPbiaftKBVnAv6vURPyBCSrXlTjVInxEaM-b3sJVpyouq2OEeNuD270-F0Da17AjAxDc_rOaFZDFYSuDQjknzR_hZBhGRm7kEMwY88hRGRQ1",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -14292,8 +14315,8 @@
    "best_submission_id": 378,
    "best_at": "2026-12-01T07:41:04+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1551",
-   "n_submissions": 20,
-   "last_at": "2026-12-07T05:54:48+00:00",
+   "n_submissions": 21,
+   "last_at": "2026-12-07T06:12:13+00:00",
    "rank": 8
   },
   {
