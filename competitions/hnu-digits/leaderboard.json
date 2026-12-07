@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T15:08:18+00:00",
+ "updated_at": "2026-12-07T15:09:03+00:00",
  "finalized": false,
- "next_id": 658,
+ "next_id": 659,
  "submissions": [
   {
    "id": 1,
@@ -14998,6 +14998,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 658,
+   "source": "issue",
+   "number": 1838,
+   "url": "https://github.com/gisup89/competition/issues/1838",
+   "github": "seonghyeon-ox",
+   "submitter": "캥거루근육단단",
+   "participant_key": "team:캥거루근육단단",
+   "participant_type": "team",
+   "display": "캥거루근육단단",
+   "members": [
+    "캥거루근육단단"
+   ],
+   "created_at": "2026-12-07T15:08:44+00:00",
+   "filename": "submission_hnu-digits_202612071508.enc.1.csv",
+   "sha256": "102f21605aa615fdd4793e4e581bb16774f4021b1eb0ad65373a2a25cd4546ed",
+   "public_score": 0.9905335628,
+   "private_enc": "gAAAAABrFswPPuQtf4nk5gHeHE9KC-C8Rf0sacyYUTZ20iLojjosqx5fa57AIk6DHbGG1XmbLzdx0UR2BBz0hPEq7AGWhFfA_TtHXhaVAZIQcofU5IHOpoGllfHEbcWe12zbbq1Hg1dJ",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -15266,8 +15288,8 @@
    "best_submission_id": 625,
    "best_at": "2026-12-07T08:39:06+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1805",
-   "n_submissions": 9,
-   "last_at": "2026-12-07T15:04:35+00:00",
+   "n_submissions": 10,
+   "last_at": "2026-12-07T15:08:44+00:00",
    "rank": 17
   },
   {
