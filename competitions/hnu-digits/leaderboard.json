@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T02:25:59+00:00",
+ "updated_at": "2026-12-07T02:28:01+00:00",
  "finalized": false,
- "next_id": 608,
+ "next_id": 609,
  "submissions": [
   {
    "id": 1,
@@ -13880,6 +13880,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 608,
+   "source": "issue",
+   "number": 1785,
+   "url": "https://github.com/gisup89/competition/issues/1785",
+   "github": "qntjd0526",
+   "submitter": "잘게요",
+   "participant_key": "team:잘게요",
+   "participant_type": "team",
+   "display": "잘게요",
+   "members": [
+    "잘게요"
+   ],
+   "created_at": "2026-12-07T02:27:38+00:00",
+   "filename": "submission_hnu-digits_202612070227.csv",
+   "sha256": "600da4e6bab86428adbb62083869c28e2ee30eaf762b67c930a40708afe5cff9",
+   "public_score": 0.987091222,
+   "private_enc": "gAAAAABrFhmxS7cJ4UnrkCdZzo8OKbO7PLmfPHfBfKaU38768hOgwgUD5R0e06xN8Go6LxxbOZFhhcDfvhil4fehyEy3gjttc5AR8E7hk1McTwbKv0GHevubkDKXt7gqc2p6Ct0vpN5o",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -14198,6 +14220,21 @@
    "rank": 20
   },
   {
+   "key": "team:잘게요",
+   "display": "잘게요",
+   "type": "team",
+   "members": [
+    "잘게요"
+   ],
+   "best_public": 0.987091222,
+   "best_submission_id": 608,
+   "best_at": "2026-12-07T02:27:38+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1785",
+   "n_submissions": 8,
+   "last_at": "2026-12-07T02:27:38+00:00",
+   "rank": 21
+  },
+  {
    "key": "team:안녕하세요다전공입니다잘부탁드립니다",
    "display": "안녕하세요다전공입니다잘부탁드립니다",
    "type": "team",
@@ -14211,7 +14248,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1138",
    "n_submissions": 35,
    "last_at": "2026-12-06T21:08:52+00:00",
-   "rank": 21
+   "rank": 22
   },
   {
    "key": "team:중앙값",
@@ -14226,7 +14263,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/828",
    "n_submissions": 3,
    "last_at": "2026-11-20T11:39:09+00:00",
-   "rank": 22
+   "rank": 23
   },
   {
    "key": "team:정 확 한",
@@ -14244,21 +14281,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/620",
    "n_submissions": 5,
    "last_at": "2026-11-17T16:33:42+00:00",
-   "rank": 23
-  },
-  {
-   "key": "team:잘게요",
-   "display": "잘게요",
-   "type": "team",
-   "members": [
-    "잘게요"
-   ],
-   "best_public": 0.9836488812,
-   "best_submission_id": 604,
-   "best_at": "2026-12-07T02:04:11+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1781",
-   "n_submissions": 7,
-   "last_at": "2026-12-07T02:11:23+00:00",
    "rank": 24
   },
   {
