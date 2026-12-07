@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T02:04:45+00:00",
+ "updated_at": "2026-12-07T02:08:35+00:00",
  "finalized": false,
- "next_id": 605,
+ "next_id": 606,
  "submissions": [
   {
    "id": 1,
@@ -13814,6 +13814,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 605,
+   "source": "issue",
+   "number": 1782,
+   "url": "https://github.com/gisup89/competition/issues/1782",
+   "github": "dhflxjf12-maker",
+   "submitter": "Yulia",
+   "participant_key": "team:Yulia",
+   "participant_type": "team",
+   "display": "Yulia",
+   "members": [
+    "Yulia"
+   ],
+   "created_at": "2026-12-07T02:08:03+00:00",
+   "filename": "submission_hnu-digits_202612070207.csv",
+   "sha256": "51b5d22884f7785e0e13cae962f5ca833b72472690a03a7f459698af67ce254d",
+   "public_score": 0.9896729776,
+   "private_enc": "gAAAAABrFhUjKECniOeddIO_X5jzonCJ_G-Xd42-laCPRis5redQk7u03w2_2drBOREokDXcN8tUQ_TLl5RAFpVqfpLvvASeR3x1eDpWnX9X8sYvnEsfdab2g9H649nzhEKoTx9lmeGe",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -13908,8 +13930,8 @@
    "best_submission_id": 494,
    "best_at": "2026-12-04T04:50:30+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1670",
-   "n_submissions": 6,
-   "last_at": "2026-12-07T01:03:58+00:00",
+   "n_submissions": 7,
+   "last_at": "2026-12-07T02:08:03+00:00",
    "rank": 6
   },
   {
