@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T15:05:23+00:00",
+ "updated_at": "2026-12-07T15:08:18+00:00",
  "finalized": false,
- "next_id": 657,
+ "next_id": 658,
  "submissions": [
   {
    "id": 1,
@@ -14973,6 +14973,31 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 657,
+   "source": "issue",
+   "number": 1837,
+   "url": "https://github.com/gisup89/competition/issues/1837",
+   "github": "sonyerin12341231-cloud",
+   "submitter": "예예",
+   "participant_key": "team:도스마스",
+   "participant_type": "team",
+   "display": "도스마스",
+   "members": [
+    "minkyu park",
+    "채채",
+    "예예",
+    "Minjun Lee"
+   ],
+   "created_at": "2026-12-07T15:07:55+00:00",
+   "filename": "submission_hnu-digits_202612071507.csv",
+   "sha256": "543d9382c4d316baf68c8025230d9d6a4e228844a315a025568937f59420a896",
+   "public_score": 0.9905335628,
+   "private_enc": "gAAAAABrFsviEDLk2hz13gg6Xd4zErYzHwGbuiVYrUDSVLmE98fppZSwMKaznxvWJDhKmgpgEOceczvozDW-QZRRQnaKRzPlEwG6QztPaDfLL7FWWtwQL-_wuJ4096G4JCuEwqf-H9fy",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -15146,8 +15171,8 @@
    "best_submission_id": 603,
    "best_at": "2026-12-07T01:37:35+00:00",
    "best_url": "https://github.com/gisup89/competition/issues/1780",
-   "n_submissions": 22,
-   "last_at": "2026-12-07T15:04:56+00:00",
+   "n_submissions": 23,
+   "last_at": "2026-12-07T15:07:55+00:00",
    "rank": 11
   },
   {
