@@ -3,9 +3,9 @@
  "metric": "accuracy",
  "metric_name": "Accuracy",
  "higher_is_better": true,
- "updated_at": "2026-12-07T02:11:50+00:00",
+ "updated_at": "2026-12-07T02:25:59+00:00",
  "finalized": false,
- "next_id": 607,
+ "next_id": 608,
  "submissions": [
   {
    "id": 1,
@@ -13858,6 +13858,28 @@
    "note": "",
    "status": "scored",
    "duplicate_of": null
+  },
+  {
+   "id": 607,
+   "source": "issue",
+   "number": 1784,
+   "url": "https://github.com/gisup89/competition/issues/1784",
+   "github": "seonghyeon-ox",
+   "submitter": "캥거루근육단단",
+   "participant_key": "team:캥거루근육단단",
+   "participant_type": "team",
+   "display": "캥거루근육단단",
+   "members": [
+    "캥거루근육단단"
+   ],
+   "created_at": "2026-12-07T02:25:37+00:00",
+   "filename": "submission_hnu-digits_202612070224.csv",
+   "sha256": "490b6078839ec159dcfef975ee90a22b48d8679aaf667c354957f8c80590f902",
+   "public_score": 0.9896729776,
+   "private_enc": "gAAAAABrFhk3StYCMHrfdYshEswXy_WISgWSKWJe2jLZbomp9KToOXSB3jVE7LQc1O67Bk1dynEZmCxfojpdqggod-Y-S0R9kHLZdIj1hU40Bbip7v9pJYTuAKj4o5G73ujaLVpjMJiR",
+   "note": "",
+   "status": "scored",
+   "duplicate_of": null
   }
  ],
  "public_leaderboard": [
@@ -14101,6 +14123,21 @@
    "rank": 15
   },
   {
+   "key": "team:캥거루근육단단",
+   "display": "캥거루근육단단",
+   "type": "team",
+   "members": [
+    "캥거루근육단단"
+   ],
+   "best_public": 0.9896729776,
+   "best_submission_id": 607,
+   "best_at": "2026-12-07T02:25:37+00:00",
+   "best_url": "https://github.com/gisup89/competition/issues/1784",
+   "n_submissions": 7,
+   "last_at": "2026-12-07T02:25:37+00:00",
+   "rank": 16
+  },
+  {
    "key": "team:71M",
    "display": "71M",
    "type": "team",
@@ -14113,7 +14150,7 @@
    "best_url": "https://github.com/gisup89/competition/issues/1687",
    "n_submissions": 50,
    "last_at": "2026-12-06T15:34:56+00:00",
-   "rank": 16
+   "rank": 17
   },
   {
    "key": "team:한빅",
@@ -14128,21 +14165,6 @@
    "best_url": "https://github.com/gisup89/competition/issues/1737",
    "n_submissions": 18,
    "last_at": "2026-12-05T20:09:21+00:00",
-   "rank": 17
-  },
-  {
-   "key": "team:캥거루근육단단",
-   "display": "캥거루근육단단",
-   "type": "team",
-   "members": [
-    "캥거루근육단단"
-   ],
-   "best_public": 0.9879518072,
-   "best_submission_id": 498,
-   "best_at": "2026-12-04T08:56:43+00:00",
-   "best_url": "https://github.com/gisup89/competition/issues/1674",
-   "n_submissions": 6,
-   "last_at": "2026-12-06T02:54:35+00:00",
    "rank": 18
   },
   {
